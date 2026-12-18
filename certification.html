@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>
+// On refresh, keep the current tab but prevent the browser restoring an old scroll position.
+const certificationReload = (performance.getEntriesByType('navigation')[0]?.type === 'reload') ||
+  (performance.navigation?.type === 1);
+if (certificationReload && 'scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (certificationReload) {
+  window.addEventListener('pageshow', () => {
+    const resetScroll = () => window.scrollTo({top:0,left:0,behavior:'instant'});
+    resetScroll();
+    requestAnimationFrame(() => requestAnimationFrame(resetScroll));
+  }, {once:true});
+}
+</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Certification | Claude Certified Architect – Foundations | Anirban Sarkar</title>
 <meta name="description" content="Anirban Sarkar’s Claude Architect certification experience: a working professional’s seven-day study playbook, visual exam blueprint, knowledge maps and exam strategy.">
