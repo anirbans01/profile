@@ -13,3 +13,6 @@
 
 /* Shared footer surface */
 .site-footer{background:#f1f3f5;padding-left:max(24px,calc((100% - 1180px)/2 + 24px));padding-right:max(24px,calc((100% - 1180px)/2 + 24px))}
+
+/* Consistent active-page highlight across the shared navigation. */
+.site-nav .nav-links a.active,.site-nav .nav-links a[aria-current="page"]{color:#235c91;background:var(--surface-2);border-bottom:2px solid #235c91}
