@@ -21,3 +21,6 @@
 .site-nav .nav-links a[href="certification.html"]{position:relative}
 .site-nav .nav-links a[href="certification.html"]::after{content:"New";position:absolute;top:-8px;right:0;display:inline-block;padding:2px 5px;border-radius:999px;background:#d93025;color:#fff;font-size:.54rem;line-height:1.1;font-weight:800;letter-spacing:.025em;pointer-events:none;white-space:nowrap}
 @media(max-width:820px){.site-nav .nav-links a[href="certification.html"]::after{top:-5px}}
+
+/* Keep the expanded navigation readable on narrower desktop screens. */
+@media(min-width:821px) and (max-width:1450px){.site-nav .nav-inner .nav-links,.site-nav .cert-nav .nav-links{column-gap:10px;row-gap:7px;flex-wrap:wrap}}
