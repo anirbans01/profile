@@ -59,6 +59,9 @@
 .domain-map[open] .domain-collapse{display:inline}
 @media(max-width:490px){.domain-map .domain-title{grid-template-columns:auto minmax(0,1fr) auto;gap:8px}.domain-map .domain-title .weight{grid-column:2;grid-row:2}.domain-toggle{grid-column:3;grid-row:2;min-width:0;padding:6px 9px}}
 #answer-feedback[data-result="correct"]{color:#137333}#answer-feedback[data-result="incorrect"]{color:#b3261e}
+/* Align the certification header with the navigation spacing on the other pages. */
+@media(min-width:821px){.site-nav .cert-nav{width:min(1540px,calc(100% - 48px));max-width:1540px;margin:0 auto;padding:12px 0;display:flex;align-items:center;justify-content:center;gap:18px}.site-nav .cert-nav .brand{flex:0 0 auto;text-decoration:none;color:inherit}.site-nav .cert-nav .nav-links{display:flex;align-items:center;justify-content:center;gap:18px;flex:0 1 auto;flex-wrap:wrap}.site-nav .cert-nav .nav-links a{font-size:.74rem;padding:7px 0;white-space:nowrap}}
+@media(min-width:821px) and (max-width:1100px){.site-nav .cert-nav .nav-links{gap:10px}}
 </style>
 </head>
 <body>
