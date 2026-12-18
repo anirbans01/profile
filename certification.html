@@ -45,6 +45,19 @@
 #claude-architect .hero-score b{font-size:1.2rem;line-height:1.2}
 @media(max-width:820px){#claude-architect .hero{grid-template-columns:minmax(0,1fr) 220px;padding:15px 18px;gap:14px}#claude-architect .badge-frame{gap:8px;padding:10px}#claude-architect .badge-frame img{width:55px;height:55px}}
 @media(max-width:600px){#claude-architect .hero{grid-template-columns:1fr;padding:16px;gap:12px}#claude-architect .hero h1{font-size:1.65rem}#claude-architect .badge-frame{max-width:290px;width:100%}#claude-architect .badge-frame img{width:64px;height:64px}}
+/* Expandable objective atlas */
+.domain-controls{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.domain-controls button{font:inherit;font-size:.82rem;font-weight:750;color:#18364f;background:#fff;border:1px solid #cbd8e4;border-radius:8px;padding:8px 15px;cursor:pointer}
+.domain-controls button:hover{background:#e8f0fe}
+.domain-controls button:focus-visible,.domain-map summary:focus-visible{outline:3px solid #3565a6;outline-offset:-3px}
+.domain-map .domain-title{grid-template-columns:auto minmax(0,1fr) auto auto;cursor:pointer;list-style:none}
+.domain-map .domain-title::-webkit-details-marker{display:none}
+.domain-map .domain-title::marker{content:""}
+.domain-toggle{display:inline-flex;justify-content:center;align-items:center;min-width:94px;font-size:.76rem;font-weight:750;color:var(--c);background:#ffffffc9;border:1px solid var(--c);border-radius:8px;padding:7px 11px;white-space:nowrap}
+.domain-title:hover .domain-toggle{background:#fff}
+.domain-collapse,.domain-map[open] .domain-expand{display:none}
+.domain-map[open] .domain-collapse{display:inline}
+@media(max-width:490px){.domain-map .domain-title{grid-template-columns:auto minmax(0,1fr) auto;gap:8px}.domain-map .domain-title .weight{grid-column:2;grid-row:2}.domain-toggle{grid-column:3;grid-row:2;min-width:0;padding:6px 9px}}
 </style>
 </head>
 <body>
@@ -97,6 +110,7 @@
 <section class="pane" id="knowledge" role="tabpanel" aria-labelledby="tab-knowledge" hidden>
 <div class="sec-head"><div><span class="section-label">Exam objective atlas</span><h2>30 objectives, five architectural questions.</h2><p>How I would organize the guide into a mental map: what controls the workflow, what connects it, what configures it, what validates it and what makes it reliable. Task numbers trace back to the guide; the explanations are my condensed learning lens.</p></div><span class="star-note">★ My recommended recall anchors</span></div>
 <div class="atlas-head"><div class="atlas-root"><b>Production-grade Claude system</b><span>Control · Connect · Configure · Validate · Sustain</span></div><div class="card"><h3>Task coverage</h3><div class="atlas-summary"><div class="domain1"><b>7</b><small>Control</small></div><div class="domain2"><b>5</b><small>Connect</small></div><div class="domain3"><b>6</b><small>Configure</small></div><div class="domain4"><b>6</b><small>Validate</small></div><div class="domain5"><b>6</b><small>Sustain</small></div></div><p class="subnote">30 task statements in the v1.1 exam guide.</p></div></div>
+<div class="domain-controls" role="group" aria-label="Knowledge map display controls"><button type="button" id="expand-domain-maps">Expand all <span aria-hidden="true">+</span></button><button type="button" id="collapse-domain-maps">Collapse all <span aria-hidden="true">−</span></button></div>
 <div id="domain-maps"></div>
 <noscript><p>Refer to the official exam guide for the 30 objective details. JavaScript enables the interactive knowledge maps.</p></noscript>
 <div class="sec-head divider-gap"><div><h2>Memory anchors: compare the alternatives.</h2><p>Instead of recalling 30 separate definitions, connect related concepts and practice choosing between them.</p></div></div>
@@ -138,7 +152,9 @@ const domains=[
 {n:5,title:'Context Management & Reliability',weight:15,question:'SUSTAIN · What information and guarantees survive?',groups:[['Context & state',[['5.1','Essential facts ★','Preserve exact values outside compressed history; trim irrelevant outputs.'],['5.4','Large codebase exploration','Isolate verbose work; persist findings and recovery state.']]],['Human & failure handling',[['5.2','Escalation and clarification ★','Recognize policy gaps, explicit human requests and ambiguity.'],['5.3','Error propagation','Recover locally where appropriate; report partial results and failed attempts.']]],['Evidence & quality',[['5.5','Confidence and human review','Calibrate on labeled examples; sample by field and document type.'],['5.6','Provenance and uncertainty','Keep claims linked to sources; preserve conflicting evidence and time context.']]]],anchor:'A reliable agent knows what it knows, what it has lost and when a human must decide.'}
 ];
 const mapContainer=document.getElementById('domain-maps');
-for(const d of domains){const box=document.createElement('section');box.className='domain-map domain'+d.n;box.innerHTML=`<div class="domain-title"><span class="domain-id">D${d.n}</span><div><h3>${d.title}</h3><p>${d.question}</p></div><span class="weight">${d.weight}%</span></div><div class="branches">${d.groups.map(g=>`<div class="branch"><h4>${g[0]}</h4>${g[1].map(n=>`<div class="node"><span class="id">${n[0]}</span><div><b>${n[1]}</b><p>${n[2]}</p></div></div>`).join('')}</div>`).join('')}</div><div class="remember"><strong>★ Remember:</strong> ${d.anchor}</div>`;mapContainer.appendChild(box)}
+for(const d of domains){const box=document.createElement('details');box.className='domain-map domain'+d.n;box.innerHTML=`<summary class="domain-title"><span class="domain-id">D${d.n}</span><div><h3>${d.title}</h3><p>${d.question}</p></div><span class="weight">${d.weight}%</span><span class="domain-toggle" aria-hidden="true"><span class="domain-expand">Expand +</span><span class="domain-collapse">Collapse −</span></span></summary><div class="branches">${d.groups.map(g=>`<div class="branch"><h4>${g[0]}</h4>${g[1].map(n=>`<div class="node"><span class="id">${n[0]}</span><div><b>${n[1]}</b><p>${n[2]}</p></div></div>`).join('')}</div>`).join('')}</div><div class="remember"><strong>★ Remember:</strong> ${d.anchor}</div>`;mapContainer.appendChild(box)}
+document.getElementById('expand-domain-maps').addEventListener('click',()=>{for(const section of mapContainer.querySelectorAll('details.domain-map'))section.open=true});
+document.getElementById('collapse-domain-maps').addEventListener('click',()=>{for(const section of mapContainer.querySelectorAll('details.domain-map'))section.open=false});
 const tabs=[...document.querySelectorAll('.panel-tabs [role=tab]')];
 function selectTab(id,focus=false){const selected=tabs.find(t=>t.getAttribute('aria-controls')===id)||tabs[0];for(const tab of tabs){const active=tab===selected;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;document.getElementById(tab.getAttribute('aria-controls')).hidden=!active}if(focus)selected.focus()}
 for(const [i,tab] of tabs.entries()){tab.addEventListener('click',()=>{const id=tab.getAttribute('aria-controls');selectTab(id);history.replaceState(null,'','#'+id)});tab.addEventListener('keydown',e=>{let index=i;if(e.key==='ArrowRight')index=(i+1)%tabs.length;else if(e.key==='ArrowLeft')index=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')index=0;else if(e.key==='End')index=tabs.length-1;else return;e.preventDefault();selectTab(tabs[index].getAttribute('aria-controls'),true);history.replaceState(null,'','#'+tabs[index].getAttribute('aria-controls'))})}
