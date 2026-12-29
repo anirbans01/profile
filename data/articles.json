@@ -1,0 +1,992 @@
+{
+  "articles": [
+    {
+      "id": "robotics-vla-models",
+      "title": "Vision-Language-Action Models — Teaching Robots to Understand and Act",
+      "originalTitle": "🤖 Vision-Language-Action Models — Teaching Robots to Understand and Act",
+      "shortTitle": "Vision-Language-Action Models",
+      "summary": "Large language models changed the way we interact with software. Vision-Language-Action (VLA) models are bringing a similar shift to robotics, connecting perception and human intent with physical control. The opportunity is to move beyond rigid scripts towards robots capable of responding to new situations.",
+      "category": "Physical AI",
+      "tags": [
+        "Physical AI",
+        "VLA Models",
+        "Robot Learning",
+        "Gemini Robotics"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-vla-models.html",
+      "thumbnail": "assets/images/articles/robotics-vla-models.webp",
+      "aliases": [
+        "physical-ai-robotics-2026"
+      ],
+      "shortSummary": "How robots translate what they see and what we say into physical action."
+    },
+    {
+      "id": "robotics-humanoid-robotics",
+      "title": "General-Purpose Humanoid Robotics — Beyond Single-Task Automation",
+      "originalTitle": "🤖 General-Purpose Humanoid Robotics — Beyond Single-Task Automation",
+      "shortTitle": "General-Purpose Humanoid Robotics",
+      "summary": "Traditional industrial automation excels at predictable tasks. General-purpose humanoid robots explore a different proposition: a mobile, dexterous platform that can adapt to several workflows in environments already designed for people.",
+      "category": "Physical AI",
+      "tags": [
+        "Humanoid Robotics",
+        "Industrial Automation",
+        "Physical AI",
+        "Manufacturing"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-humanoid-robotics.html",
+      "thumbnail": "assets/images/articles/robotics-humanoid-robotics.webp",
+      "aliases": [],
+      "shortSummary": "A flexible robotic workforce designed for human environments."
+    },
+    {
+      "id": "robotics-world-foundation-models",
+      "title": "World Foundation Models — Helping Robots Anticipate What Happens Next",
+      "originalTitle": "🤖 World Foundation Models — Helping Robots Anticipate What Happens Next",
+      "shortTitle": "World Foundation Models",
+      "summary": "A robot that perceives the present is useful. A robot that can also anticipate the consequences of its actions can make more informed choices. World foundation models are an important research direction for connecting perception, prediction and physical planning.",
+      "category": "Physical AI",
+      "tags": [
+        "World Models",
+        "Physical AI",
+        "Predictive Planning",
+        "Embodied AI"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-world-foundation-models.html",
+      "thumbnail": "assets/images/articles/robotics-world-foundation-models.webp",
+      "aliases": [],
+      "shortSummary": "Why predictive models could make physical reasoning more adaptable."
+    },
+    {
+      "id": "robotics-sim-to-real",
+      "title": "Sim-to-Real Learning — Training Robots in Virtual Worlds",
+      "originalTitle": "🤖 Sim-to-Real Learning — Training Robots in Virtual Worlds",
+      "shortTitle": "Sim-to-Real Learning",
+      "summary": "Training robots exclusively through physical experimentation can be slow, expensive and difficult to scale. Simulation creates an environment where teams can experiment with robot behaviors, failures and variations before deploying a policy onto real hardware.",
+      "category": "Physical AI",
+      "tags": [
+        "Robotics Simulation",
+        "Reinforcement Learning",
+        "Digital Twins",
+        "NVIDIA Isaac"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-sim-to-real.html",
+      "thumbnail": "assets/images/articles/robotics-sim-to-real.webp",
+      "aliases": [],
+      "shortSummary": "How virtual training and staged validation can accelerate robot development."
+    },
+    {
+      "id": "robotics-multi-agent-orchestration",
+      "title": "Multi-Agent Robotic Orchestration — Building Intelligent Robot Fleets",
+      "originalTitle": "🤖 Multi-Agent Robotic Orchestration — Building Intelligent Robot Fleets",
+      "shortTitle": "Multi-Agent Robotic Orchestration",
+      "summary": "The real power of robotics may come not from a single highly capable machine, but from multiple robots collaborating towards a shared objective. This is where agentic architecture, distributed systems and robotics converge.",
+      "category": "Physical AI",
+      "tags": [
+        "Multi-Agent Systems",
+        "Robotics",
+        "Agentic AI",
+        "Fleet Orchestration"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-multi-agent-orchestration.html",
+      "thumbnail": "assets/images/articles/robotics-multi-agent-orchestration.webp",
+      "aliases": [],
+      "shortSummary": "Coordinating robot roles, task allocation, state and recovery across a fleet."
+    },
+    {
+      "id": "robotics-tactile-intelligence",
+      "title": "Tactile Intelligence — Giving Robots a Sense of Touch",
+      "originalTitle": "🤖 Tactile Intelligence — Giving Robots a Sense of Touch",
+      "shortTitle": "Tactile Intelligence",
+      "summary": "Robots that can see objects still face a major challenge: knowing what happens at the moment of contact. Tactile intelligence brings sensing and adaptive feedback into manipulation, enabling more nuanced interactions with fragile, irregular or moving objects.",
+      "category": "Physical AI",
+      "tags": [
+        "Tactile Sensors",
+        "Dexterous Manipulation",
+        "Physical AI",
+        "Robotics"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-tactile-intelligence.html",
+      "thumbnail": "assets/images/articles/robotics-tactile-intelligence.webp",
+      "aliases": [],
+      "shortSummary": "How touch and force feedback complement vision for delicate manipulation."
+    },
+    {
+      "id": "robotics-edge-ai",
+      "title": "Edge AI and On-Device Reasoning — Bringing Intelligence to the Robot",
+      "originalTitle": "🤖 Edge AI and On-Device Reasoning — Bringing Intelligence to the Robot",
+      "shortTitle": "Edge AI and On-Device Reasoning",
+      "summary": "A physical robot operates in an environment that continues to change even when network connectivity degrades. Edge AI places important perception and reasoning functions close to the machine, complementing cloud-based training and fleet management.",
+      "category": "Physical AI",
+      "tags": [
+        "Edge AI",
+        "Robotics Computing",
+        "On-Device Inference",
+        "NVIDIA Jetson"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-edge-ai.html",
+      "thumbnail": "assets/images/articles/robotics-edge-ai.webp",
+      "aliases": [],
+      "shortSummary": "Balancing local execution, cloud intelligence and operational resilience."
+    },
+    {
+      "id": "robotics-foundation-models",
+      "title": "Robot Foundation Models — Learning Skills Across Different Robot Bodies",
+      "originalTitle": "🤖 Robot Foundation Models — Learning Skills Across Different Robot Bodies",
+      "shortTitle": "Robot Foundation Models",
+      "summary": "Much of traditional robotics requires specialized programming or training for each new robot and task. Robot foundation models aim to learn reusable representations and physical skills across diverse training experiences, reducing the need to start from scratch every time.",
+      "category": "Physical AI",
+      "tags": [
+        "Robot Foundation Models",
+        "Cross-Embodiment Learning",
+        "Physical Intelligence",
+        "VLA"
+      ],
+      "date": "December 2026",
+      "href": "articles/robotics-foundation-models.html",
+      "thumbnail": "assets/images/articles/robotics-foundation-models.webp",
+      "aliases": [],
+      "shortSummary": "Why reusable physical skills could change how robotic systems are trained."
+    },
+    {
+      "id": "from-sdlc-to-aidlc",
+      "title": "From SDLC to AIDLC — Rethinking the Engineering Lifecycle for the Agentic Era",
+      "originalTitle": "🤖 From SDLC to AIDLC — Rethinking the Engineering Lifecycle for the Agentic Era",
+      "shortTitle": "From SDLC to AIDLC",
+      "summary": "AI is changing more than the way engineers write code. The deeper shift is from a traditional Software Development Lifecycle to an AI Development Lifecycle in which people, agents, enterprise knowledge, engineering tools and governance work together from requirements through production and continuous improvement.",
+      "category": "Agentic AI",
+      "tags": [
+        "AIDLC",
+        "Agentic Engineering",
+        "SDLC",
+        "AI Engineering"
+      ],
+      "date": "",
+      "href": "articles/from-sdlc-to-aidlc.html",
+      "thumbnail": "assets/images/articles/from-sdlc-to-aidlc.webp",
+      "aliases": [],
+      "shortSummary": "Rethinking the engineering lifecycle for the agentic era."
+    },
+    {
+      "id": "modernization-decision-problem",
+      "title": "Modernization Is a Decision Problem, Not a Migration Project",
+      "originalTitle": "♻️ Modernization Is a Decision Problem, Not a Migration Project",
+      "shortTitle": "Modernization Is a Decision Problem",
+      "summary": "Enterprise modernization is often framed as moving applications to a newer runtime, framework or cloud platform. The harder problem is deciding what should change, why it should change, when it should change and which modernization path creates the best outcome.",
+      "category": "Architecture",
+      "tags": [
+        "Modernization",
+        "Technical Debt",
+        "Architecture",
+        "AI"
+      ],
+      "date": "",
+      "href": "articles/modernization-decision-problem.html",
+      "thumbnail": "assets/images/articles/modernization-decision-problem.webp",
+      "aliases": [],
+      "shortSummary": "Why modernization needs evidence and choices—not just migration."
+    },
+    {
+      "id": "ai-across-engineering-system",
+      "title": "Beyond the Coding Assistant — AI Across the Engineering System",
+      "originalTitle": "🧠 Beyond the Coding Assistant — AI Across the Engineering System",
+      "shortTitle": "Beyond the Coding Assistant",
+      "summary": "The most visible use of generative AI in engineering is code generation. But coding is only one activity inside a much larger system. The bigger opportunity is to apply intelligence and agency horizontally across architecture, platforms, delivery, modernization, reliability and engineering improvement.",
+      "category": "Agentic AI",
+      "tags": [
+        "AI Engineering",
+        "Agents",
+        "Architecture",
+        "Platforms",
+        "Reliability"
+      ],
+      "date": "",
+      "href": "articles/ai-across-engineering-system.html",
+      "thumbnail": "assets/images/articles/ai-across-engineering-system.webp",
+      "aliases": [],
+      "shortSummary": "AI as a horizontal capability across the engineering system."
+    },
+    {
+      "id": "platform-engineering-golden-paths",
+      "title": "From Infrastructure to Platform Engineering — Building Golden Paths at Enterprise Scale",
+      "originalTitle": "🛠️ From Infrastructure to Platform Engineering — Building Golden Paths at Enterprise Scale",
+      "shortTitle": "Building Golden Paths at Enterprise Scale",
+      "summary": "Platform engineering is not simply a new name for infrastructure or DevOps. Its purpose is to convert common engineering needs into reusable, self-service capabilities that allow teams to move faster without repeatedly solving security, deployment, observability and operational problems.",
+      "category": "Cloud & Platforms",
+      "tags": [
+        "Platform Engineering",
+        "Developer Experience",
+        "Golden Paths",
+        "Cloud"
+      ],
+      "date": "",
+      "href": "articles/platform-engineering-golden-paths.html",
+      "thumbnail": "assets/images/articles/platform-engineering-golden-paths.webp",
+      "aliases": [],
+      "shortSummary": "From infrastructure to reusable self-service platform capabilities."
+    },
+    {
+      "id": "measuring-ai-engineering",
+      "title": "Measuring AI Engineering — Why Adoption Is Not the Same as Effectiveness",
+      "originalTitle": "📊 Measuring AI Engineering — Why Adoption Is Not the Same as Effectiveness",
+      "shortTitle": "Measuring AI Engineering",
+      "summary": "Counting AI licenses, prompts or active users tells us whether AI is being used. It does not tell us whether engineering is becoming better. AI engineering needs a measurement model that connects adoption to engineering impact and ultimately to business outcomes.",
+      "category": "Engineering",
+      "tags": [
+        "Engineering Effectiveness",
+        "AI Analytics",
+        "Productivity",
+        "Outcomes"
+      ],
+      "date": "",
+      "href": "articles/measuring-ai-engineering.html",
+      "thumbnail": "assets/images/articles/measuring-ai-engineering.webp",
+      "aliases": [],
+      "shortSummary": "Why adoption is not the same as effectiveness."
+    },
+    {
+      "id": "topic-attention-mechanisms-llm",
+      "title": "Multi-Head Attention, Causal Attention, and Cross-Attention in LLMs",
+      "originalTitle": "🧠 Multi-Head Attention, Causal Attention, and Cross-Attention in LLMs",
+      "shortTitle": "Multi-Head Attention, Causal Attention, and Cross-Attention in LLMs",
+      "summary": "Attention mechanisms are the architectural heart of modern Large Language Models. Understanding the differences between Multi-Head Attention, Causal Attention, and Cross-Attention is key to understanding how LLMs read, generate, and reason over text.",
+      "category": "AI & LLMs",
+      "tags": [
+        "LLMs",
+        "Transformers",
+        "Attention Mechanisms",
+        "Deep Learning"
+      ],
+      "date": "",
+      "href": "articles/topic-attention-mechanisms-llm.html",
+      "thumbnail": "assets/images/articles/topic-attention-mechanisms-llm.webp",
+      "aliases": [],
+      "shortSummary": "Understanding the three foundational attention patterns that power every modern Large Language Model."
+    },
+    {
+      "id": "topic-agents-reshaping-sdlc",
+      "title": "How Agents Are Reshaping the Software Development Lifecycle",
+      "originalTitle": "🤖 How Agents Are Reshaping the Software Development Lifecycle",
+      "shortTitle": "How Agents Are Reshaping the SDLC",
+      "summary": "Autonomous agents are fundamentally transforming how software is designed, built, tested, and deployed. From code generation to deployment automation, agents are accelerating every phase of the SDLC.",
+      "category": "Agentic AI",
+      "tags": [
+        "SDLC",
+        "Agents",
+        "Development Automation"
+      ],
+      "date": "",
+      "href": "articles/topic-agents-reshaping-sdlc.html",
+      "thumbnail": "assets/images/articles/topic-agents-reshaping-sdlc.webp",
+      "aliases": [],
+      "shortSummary": "Autonomous agents are transforming every phase of software development—from code generation to deployment automation."
+    },
+    {
+      "id": "topic-product-engineering-maturity",
+      "title": "Why Product Engineering Maturity Is Critical While Building a Product",
+      "originalTitle": "🏆 Why Product Engineering Maturity Is Critical While Building a Product",
+      "shortTitle": "Product Engineering Maturity",
+      "summary": "Product engineering maturity determines how quickly a team can innovate, respond to market changes, and deliver reliable features. Without it, teams stumble through delivery, accumulating technical debt and frustrated users.",
+      "category": "Engineering",
+      "tags": [
+        "Product Engineering",
+        "Maturity",
+        "Development Excellence"
+      ],
+      "date": "",
+      "href": "articles/topic-product-engineering-maturity.html",
+      "thumbnail": "assets/images/articles/topic-product-engineering-maturity.webp",
+      "aliases": [],
+      "shortSummary": "Why engineering maturity is critical for building products that ship fast and scale reliably."
+    },
+    {
+      "id": "topic-aiops-production-readiness",
+      "title": "How AIOps Builds the Right Production System",
+      "originalTitle": "⚙️ How AIOps Builds the Right Production System",
+      "shortTitle": "How AIOps Builds the Right Production System",
+      "summary": "Strong production systems require AIOps to detect issues early, automate remediation, and keep services resilient as scale grows.",
+      "category": "Engineering",
+      "tags": [
+        "AIOps",
+        "Production Reliability"
+      ],
+      "date": "",
+      "href": "articles/topic-aiops-production-readiness.html",
+      "thumbnail": "assets/images/articles/topic-aiops-production-readiness.webp",
+      "aliases": [],
+      "shortSummary": "Strong production systems require AIOps to detect issues early, automate remediation, and keep services resilient."
+    },
+    {
+      "id": "topic-agentic-modernization",
+      "title": "How Agents Speed Application Modernization",
+      "originalTitle": "🛠️ How Agents Speed Application Modernization",
+      "shortTitle": "Agents for Application Modernization",
+      "summary": "Agents can help teams understand legacy systems and fast-track modernization efforts by automatically mapping behavior and dependencies.",
+      "category": "Agentic AI",
+      "tags": [
+        "Application Modernization",
+        "System Understanding"
+      ],
+      "date": "",
+      "href": "articles/topic-agentic-modernization.html",
+      "thumbnail": "assets/images/articles/topic-agentic-modernization.webp",
+      "aliases": [],
+      "shortSummary": "How agents can map legacy application behavior and accelerate safe modernization."
+    },
+    {
+      "id": "topic-agentic-architecture",
+      "title": "Agentic Architecture in Enterprise Systems",
+      "originalTitle": "🏗️ Agentic Architecture in Enterprise Systems",
+      "shortTitle": "Agentic Architecture in Enterprise Systems",
+      "summary": "Designing systems where autonomous agents collaborate with human workflows, with strong governance and orchestration.",
+      "category": "Architecture",
+      "tags": [
+        "Agentic AI",
+        "Enterprise Architecture"
+      ],
+      "date": "",
+      "href": "articles/topic-agentic-architecture.html",
+      "thumbnail": "assets/images/articles/topic-agentic-architecture.webp",
+      "aliases": [],
+      "shortSummary": "Designing autonomous agent ecosystems that align with enterprise controls and execution goals."
+    },
+    {
+      "id": "topic-autonomous-product-engineering",
+      "title": "Autonomous AI Product Engineering Playbooks",
+      "originalTitle": "🚀 Autonomous AI Product Engineering Playbooks",
+      "shortTitle": "Autonomous AI Product Engineering",
+      "summary": "Playbooks for product teams to build agentic capabilities into digital products with rapid experimentation.",
+      "category": "Agentic AI",
+      "tags": [
+        "Product Engineering",
+        "AI Lifecycle"
+      ],
+      "date": "",
+      "href": "articles/topic-autonomous-product-engineering.html",
+      "thumbnail": "assets/images/articles/topic-autonomous-product-engineering.webp",
+      "aliases": [],
+      "shortSummary": "Playbook for embedding agentic behavior in product design and release processes."
+    },
+    {
+      "id": "topic-production-ai-reliability",
+      "title": "Production AI Systems Reliability & Observability",
+      "originalTitle": "🛡️ Production AI Systems Reliability & Observability",
+      "shortTitle": "Production AI Reliability & Observability",
+      "summary": "How to maintain production-grade availability and trust for agentic AI systems using robust observability.",
+      "category": "Engineering",
+      "tags": [
+        "Reliability",
+        "Observability"
+      ],
+      "date": "",
+      "href": "articles/topic-production-ai-reliability.html",
+      "thumbnail": "assets/images/articles/topic-production-ai-reliability.webp",
+      "aliases": [],
+      "shortSummary": "Critical metrics and patterns for resilient AI in production systems."
+    },
+    {
+      "id": "topic-secure-engineering-agentic-ai",
+      "title": "Key Focus Areas of Secure Engineering in Today's Agentic AI World",
+      "originalTitle": "🔐 Key Focus Areas of Secure Engineering in Today's Agentic AI World",
+      "shortTitle": "Secure Engineering in Agentic AI",
+      "summary": "Agentic AI systems introduce new security challenges. Securing them requires rethinking threat models, governance, and defensive strategies across the entire engineering lifecycle.",
+      "category": "Engineering",
+      "tags": [
+        "Security",
+        "Agentic AI",
+        "Engineering Practices"
+      ],
+      "date": "",
+      "href": "articles/topic-secure-engineering-agentic-ai.html",
+      "thumbnail": "assets/images/articles/topic-secure-engineering-agentic-ai.webp",
+      "aliases": [],
+      "shortSummary": "Key focus areas for securing autonomous agents: threat modeling, supply chain security, prompt injection defense, and governance."
+    },
+    {
+      "id": "evil-llms-fraudgpt-wormgpt",
+      "title": "FraudGPT and WormGPT: The Rise of \"Evil LLMs\"",
+      "originalTitle": "⚠️ FraudGPT and WormGPT: The Rise of \"Evil LLMs\"",
+      "shortTitle": "Rise of \"Evil LLMs\"",
+      "summary": "FraudGPT and WormGPT are often referred to as \"Evil LLMs\" (Large Language Models). They are generative AI tools sold on the dark web and cybercrime forums, specifically created to assist malicious actors with various automated tasks.",
+      "category": "Technology & Society",
+      "tags": [
+        "Cybersecurity",
+        "AI Threats",
+        "Dark Web"
+      ],
+      "date": "",
+      "href": "articles/evil-llms-fraudgpt-wormgpt.html",
+      "thumbnail": "assets/images/articles/evil-llms-fraudgpt-wormgpt.webp",
+      "aliases": [],
+      "shortSummary": "FraudGPT and WormGPT are malicious AI tools sold on the dark web, stripping away ethical constraints to enable sophisticated cybercrime."
+    },
+    {
+      "id": "topic-product-architecture-ai",
+      "title": "AI-Driven Product Architecture for Resilient Platforms",
+      "originalTitle": "🧩 AI-Driven Product Architecture for Resilient Platforms",
+      "shortTitle": "AI-Driven Product Architecture",
+      "summary": "Structuring product architecture to treat AI services as composable, testable, and replaceable components.",
+      "category": "Architecture",
+      "tags": [
+        "Product Architecture",
+        "AI Platforms"
+      ],
+      "date": "",
+      "href": "articles/topic-product-architecture-ai.html",
+      "thumbnail": "assets/images/articles/topic-product-architecture-ai.webp",
+      "aliases": [],
+      "shortSummary": "How product architecture evolves with AI-first composable services and data fabrics."
+    },
+    {
+      "id": "topic-agentic-mesh",
+      "title": "Agentic Mesh for Cross-Domain Orchestration",
+      "originalTitle": "🕸️ Agentic Mesh for Cross-Domain Orchestration",
+      "shortTitle": "Agentic Mesh Orchestration",
+      "summary": "Coordinating specialized agents in an event-driven mesh to execute multi-step workflows reliably.",
+      "category": "Agentic AI",
+      "tags": [
+        "Orchestration",
+        "Distributed AI"
+      ],
+      "date": "",
+      "href": "articles/topic-agentic-mesh.html",
+      "thumbnail": "assets/images/articles/topic-agentic-mesh.webp",
+      "aliases": [],
+      "shortSummary": "Coordinating many domain agents with policy engines and event-driven flows."
+    },
+    {
+      "id": "topic-rl-decision-engines",
+      "title": "Reinforcement Learning in Production Decision Engines",
+      "originalTitle": "🎯 Reinforcement Learning in Production Decision Engines",
+      "shortTitle": "Reinforcement Learning Decision Engines",
+      "summary": "RL-based controllers are increasingly used to steer complex real-time operational decisions in production.",
+      "category": "Research",
+      "tags": [
+        "Reinforcement Learning",
+        "Optimization"
+      ],
+      "date": "",
+      "href": "articles/topic-rl-decision-engines.html",
+      "thumbnail": "assets/images/articles/topic-rl-decision-engines.webp",
+      "aliases": [],
+      "shortSummary": "RL in production decision-making pipelines for continuous optimization."
+    },
+    {
+      "id": "topic-aiops-ci-cd",
+      "title": "AI Ops & CI/CD Convergence",
+      "originalTitle": "🛠️ AI Ops & CI/CD Convergence",
+      "shortTitle": "AI Ops & CI/CD Convergence",
+      "summary": "CI/CD pipelines are evolving to include model packaging, drift checks, and auto-remediation as core delivery steps.",
+      "category": "Engineering",
+      "tags": [
+        "DevOps",
+        "AI Ops"
+      ],
+      "date": "",
+      "href": "articles/topic-aiops-ci-cd.html",
+      "thumbnail": "assets/images/articles/topic-aiops-ci-cd.webp",
+      "aliases": [],
+      "shortSummary": "Automated readiness checks and uniform deployment for agentic systems."
+    },
+    {
+      "id": "topic-lang-translation-microservices",
+      "title": "Language Translation Microservices with LLMs",
+      "originalTitle": "🌐 Language Translation Microservices with LLMs",
+      "shortTitle": "Language Translation Microservices",
+      "summary": "Designing low-latency translation microservices that combine LLM prompts with fast NMT engines and caching.",
+      "category": "Research",
+      "tags": [
+        "Machine Translation",
+        "Microservices"
+      ],
+      "date": "",
+      "href": "articles/topic-lang-translation-microservices.html",
+      "thumbnail": "assets/images/articles/topic-lang-translation-microservices.webp",
+      "aliases": [],
+      "shortSummary": "LLM-based localization and NMT microservice design patterns."
+    },
+    {
+      "id": "topic-nmt-pipeline",
+      "title": "Neural Machine Translation Pipeline Architectures",
+      "originalTitle": "🧾 Neural Machine Translation Pipeline Architectures",
+      "shortTitle": "Neural Machine Translation Architecture",
+      "summary": "Scalable NMT architectures include data ingestion, pre-processing, model serving, post-editing, and quality feedback loops.",
+      "category": "Research",
+      "tags": [
+        "NMT",
+        "Pipeline Design"
+      ],
+      "date": "",
+      "href": "articles/topic-nmt-pipeline.html",
+      "thumbnail": "assets/images/articles/topic-nmt-pipeline.webp",
+      "aliases": [],
+      "shortSummary": "End-to-end architecture for scalable, adaptive translation pipelines."
+    },
+    {
+      "id": "topic-cross-lingual-ai",
+      "title": "Cross-lingual Production AI and Globalization",
+      "originalTitle": "🔁 Cross-lingual Production AI and Globalization",
+      "shortTitle": "Cross-lingual Production AI",
+      "summary": "Cross-lingual AI systems unify translation, culture-aware UX, and global governance into a single product experience.",
+      "category": "Research",
+      "tags": [
+        "Globalization",
+        "Multilingual AI"
+      ],
+      "date": "",
+      "href": "articles/topic-cross-lingual-ai.html",
+      "thumbnail": "assets/images/articles/topic-cross-lingual-ai.webp",
+      "aliases": [],
+      "shortSummary": "Globalization strategies for multilingual AI platforms."
+    },
+    {
+      "id": "topic-ai-first-engineering",
+      "title": "Industry Trend: AI-First Product Platform Engineering",
+      "originalTitle": "🌟 Industry Trend: AI-First Product Platform Engineering",
+      "shortTitle": "AI-First Platform Engineering Trends",
+      "summary": "Businesses are shifting from AI-augmented features to AI-first platforms where automation and insight are core differentiators.",
+      "category": "Cloud & Platforms",
+      "tags": [
+        "Industry Trends",
+        "AI Products"
+      ],
+      "date": "",
+      "href": "articles/topic-ai-first-engineering.html",
+      "thumbnail": "assets/images/articles/topic-ai-first-engineering.webp",
+      "aliases": [],
+      "shortSummary": "Latest industry shift toward AI as the core product platform."
+    },
+    {
+      "id": "topic-distributed-agentic",
+      "title": "Emerging Architecture: Distributed Agentic Microservices",
+      "originalTitle": "🧩 Emerging Architecture: Distributed Agentic Microservices",
+      "shortTitle": "Distributed Agentic Microservices",
+      "summary": "Independent agent services coordinate by events and contracts, enabling stronger scaling and autonomous decision layers.",
+      "category": "Architecture",
+      "tags": [
+        "Microservices",
+        "Agentic AI"
+      ],
+      "date": "",
+      "href": "articles/topic-distributed-agentic.html",
+      "thumbnail": "assets/images/articles/topic-distributed-agentic.webp",
+      "aliases": [],
+      "shortSummary": "Architecture of independent, collaborative agents in production."
+    },
+    {
+      "id": "topic-ethical-governance",
+      "title": "Ethical Governance for Agentic Production Systems",
+      "originalTitle": "🧭 Ethical Governance for Agentic Production Systems",
+      "shortTitle": "Ethical Governance for Production AI",
+      "summary": "Edge-case safety, fairness, and human-in-the-loop checkpoints are vital for agentic systems in production.",
+      "category": "Technology & Society",
+      "tags": [
+        "Ethics",
+        "Governance"
+      ],
+      "date": "",
+      "href": "articles/topic-ethical-governance.html",
+      "thumbnail": "assets/images/articles/topic-ethical-governance.webp",
+      "aliases": [],
+      "shortSummary": "Guidance on rights, transparency and human oversight in agentic systems."
+    },
+    {
+      "id": "topic-hybrid-cloud-mesh",
+      "title": "Hybrid Cloud/Data Mesh for AI-Native Products",
+      "originalTitle": "☁️ Hybrid Cloud/Data Mesh for AI-Native Products",
+      "shortTitle": "Hybrid Cloud + Data Mesh for AI",
+      "summary": "AI-native products demand a hybrid architecture where compute and data domains are federated but consistent.",
+      "category": "Cloud & Platforms",
+      "tags": [
+        "Cloud Architecture",
+        "Data Mesh"
+      ],
+      "date": "",
+      "href": "articles/topic-hybrid-cloud-mesh.html",
+      "thumbnail": "assets/images/articles/topic-hybrid-cloud-mesh.webp",
+      "aliases": [],
+      "shortSummary": "Data and compute strategy for AI-native architectures across clouds and edge."
+    },
+    {
+      "id": "topic-cicd-modelops",
+      "title": "AI-Enhanced CI/CD: Code-to-Model Ops",
+      "originalTitle": "🔁 AI-Enhanced CI/CD: Code-to-Model Ops",
+      "shortTitle": "CI/CD to ModelOps Convergence",
+      "summary": "Converging engineering pipelines for code and models improves deploy speed, reproducibility, and governance.",
+      "category": "Engineering",
+      "tags": [
+        "ModelOps",
+        "CI/CD"
+      ],
+      "date": "",
+      "href": "articles/topic-cicd-modelops.html",
+      "thumbnail": "assets/images/articles/topic-cicd-modelops.webp",
+      "aliases": [],
+      "shortSummary": "Unified pipelines for code and model release in modern AI-product stacks."
+    },
+    {
+      "id": "meta-ad-targeting",
+      "title": "Meta to Use Chatbot Conversations for Ad Targeting",
+      "originalTitle": "📢 Meta to Use Chatbot Conversations for Ad Targeting",
+      "shortTitle": "Meta to Use Chatbot Conversations for Ads",
+      "summary": "Starting December 16, 2025, Meta will begin incorporating user chatbot conversations into its advertising ecosystem. According to The Wall Street Journal, the tech giant will analyze interactions with its AI chatbot to better personalize ads. Sensitive topics such as health, religion, and politics are excluded from this data collection, but everything else—from casual shopping queries to entertainment discussions—may become part of Meta’s massive advertising dataset.",
+      "category": "Technology & Society",
+      "tags": [
+        "Social Media",
+        "Advertising",
+        "AI Policy"
+      ],
+      "date": "",
+      "href": "articles/meta-ad-targeting.html",
+      "thumbnail": "assets/images/articles/meta-ad-targeting.webp",
+      "aliases": [],
+      "shortSummary": "Starting Dec 2025, Meta will use AI chatbot conversations to personalize ads, excluding sensitive topics."
+    },
+    {
+      "id": "world-models",
+      "title": "Developing World Models to Go Beyond LLMs",
+      "originalTitle": "🌍 Developing World Models to Go Beyond LLMs",
+      "shortTitle": "AI World Models",
+      "summary": "Large Language Models (LLMs) like GPT have transformed the AI landscape by generating coherent text, writing code, and even offering creative insights. However, their limitation lies in their scope: they operate only in the space of words and patterns, not in understanding real-world cause-and-effect. To push beyond these boundaries, major AI research labs are investing in “world models”—AI systems designed to simulate environments, reason about physical dynamics, and predict future outcomes.",
+      "category": "Research",
+      "tags": [
+        "AI Research",
+        "Simulation",
+        "AGI"
+      ],
+      "date": "",
+      "href": "articles/world-models.html",
+      "thumbnail": "assets/images/articles/world-models.webp",
+      "aliases": [],
+      "shortSummary": "Big AI labs are building world models that simulate environments to go beyond the limits of LLMs."
+    },
+    {
+      "id": "microsoft-warning",
+      "title": "Microsoft Warns of Future AI Intervention",
+      "originalTitle": "⚠️ Microsoft Warns of Future AI Intervention",
+      "shortTitle": "Microsoft Warns of AI Intervention",
+      "summary": "In a recent statement, Microsoft’s AI leadership cautioned that within the next 5 to 10 years, advanced artificial intelligence systems could require “military-grade intervention” to prevent misuse or catastrophic failures. The warning underscores growing concerns among AI developers that rapid progress in AI capabilities may outpace society’s ability to regulate or contain them.",
+      "category": "Technology & Society",
+      "tags": [
+        "AI Policy",
+        "Risk",
+        "Security"
+      ],
+      "date": "",
+      "href": "articles/microsoft-warning.html",
+      "thumbnail": "assets/images/articles/microsoft-warning.webp",
+      "aliases": [],
+      "shortSummary": "Microsoft suggests advanced AI may need “military-grade intervention” within the next decade."
+    },
+    {
+      "id": "deepmind-safety",
+      "title": "DeepMind Expands Frontier Safety Framework",
+      "originalTitle": "🛡️ DeepMind Expands Frontier Safety Framework",
+      "shortTitle": "DeepMind Safety Framework",
+      "summary": "Google DeepMind has released an update to its “Frontier Safety Framework,” the policy structure guiding the safe development of its most advanced AI systems. The framework outlines risk assessment protocols, red lines for deployment, and intervention measures to prevent unintended consequences. This latest update expands the framework to cover new risk domains and strengthens its assessment methodology.",
+      "category": "Technology & Society",
+      "tags": [
+        "AI Safety",
+        "Governance",
+        "Risk Management"
+      ],
+      "date": "",
+      "href": "articles/deepmind-safety.html",
+      "thumbnail": "assets/images/articles/deepmind-safety.webp",
+      "aliases": [],
+      "shortSummary": "DeepMind expands its Frontier Safety Framework to cover new risk domains and improve oversight."
+    },
+    {
+      "id": "ai-materials",
+      "title": "AI Designs New Materials & Breakthrough “CRESt” Platform",
+      "originalTitle": "🔬 AI Designs New Materials & Breakthrough “CRESt” Platform",
+      "shortTitle": "AI Designs New Materials",
+      "summary": "Researchers at MIT have unveiled two major breakthroughs in AI-assisted materials science. First, a new platform called “CRESt” (Cross-Referencing Experimental Science and Text) can analyze vast scientific literature, run experiments, and propose novel materials. Second, MIT’s “SCIGEN” tool allows generative AI to design materials following specific rules, enabling the creation of compounds with desired properties.",
+      "category": "Research",
+      "tags": [
+        "Science",
+        "Materials",
+        "Machine Learning"
+      ],
+      "date": "",
+      "href": "articles/ai-materials.html",
+      "thumbnail": "assets/images/articles/ai-materials.webp",
+      "aliases": [],
+      "shortSummary": "MIT unveils CRESt and SCIGEN platforms that speed up material discovery using AI-driven science."
+    },
+    {
+      "id": "huawei-hardware",
+      "title": "Huawei Claims AI Hardware Independence from Nvidia",
+      "originalTitle": "🇨🇳 Huawei Claims AI Hardware Independence from Nvidia",
+      "shortTitle": "Huawei’s AI Hardware Independence",
+      "summary": "Huawei has announced the creation of a new AI supernode cluster built entirely with domestic chipmaking technologies. The move is designed to reduce dependence on Nvidia and other Western suppliers amid ongoing U.S.–China trade tensions. Reported by the South China Morning Post, the development highlights China’s determination to achieve technological self-sufficiency in critical AI infrastructure.",
+      "category": "Cloud & Platforms",
+      "tags": [
+        "Hardware",
+        "Geopolitics",
+        "AI Infrastructure"
+      ],
+      "date": "",
+      "href": "articles/huawei-hardware.html",
+      "thumbnail": "assets/images/articles/huawei-hardware.webp",
+      "aliases": [],
+      "shortSummary": "Huawei builds a domestic AI supernode cluster to reduce reliance on Nvidia amid trade tensions."
+    },
+    {
+      "id": "ai-bloodwork",
+      "title": "AI Improves Predictive Insights from Everyday Bloodwork",
+      "originalTitle": "🩸 AI Improves Predictive Insights from Everyday Bloodwork",
+      "shortTitle": "AI & Predictive Bloodwork",
+      "summary": "A new study shows that artificial intelligence can extract significant diagnostic insights from standard blood tests. Reported in ScienceDaily, the research demonstrates that combining routine bloodwork with AI analysis can predict outcomes in spinal cord injury patients, potentially transforming how simple lab data is used in healthcare.",
+      "category": "Research",
+      "tags": [
+        "Healthcare",
+        "AI Applications",
+        "Diagnostics"
+      ],
+      "date": "",
+      "href": "articles/ai-bloodwork.html",
+      "thumbnail": "assets/images/articles/ai-bloodwork.webp",
+      "aliases": [],
+      "shortSummary": "AI can extract predictive insights from routine blood tests, helping in spinal cord injury care."
+    },
+    {
+      "id": "unesco-ai-africa",
+      "title": "UNESCO Boosts AI in Africa with Rights-Focused Initiatives",
+      "originalTitle": "🌍 UNESCO Boosts AI in Africa with Rights-Focused Initiatives",
+      "shortTitle": "UNESCO Boosts AI in Africa",
+      "summary": "At the G20 summit, UNESCO announced an ambitious initiative to strengthen AI capacity in Africa. The program aims to train 15,000 civil servants and 5,000 judicial personnel in the responsible use of artificial intelligence, with a focus on human rights, ethics, and inclusion. By prioritizing governance as much as technical capacity, UNESCO hopes to build sustainable AI ecosystems across the continent.",
+      "category": "Technology & Society",
+      "tags": [
+        "Education",
+        "Governance",
+        "Responsible AI"
+      ],
+      "date": "",
+      "href": "articles/unesco-ai-africa.html",
+      "thumbnail": "assets/images/articles/unesco-ai-africa.webp",
+      "aliases": [],
+      "shortSummary": "UNESCO to train civil servants and judicial staff on responsible AI use with a rights-focused approach."
+    },
+    {
+      "id": "vector-databases-ai",
+      "title": "Understanding Vector Databases: How They Work and Why They Matter",
+      "originalTitle": "🧭 Understanding Vector Databases: How They Work and Why They Matter",
+      "shortTitle": "Vector databases",
+      "summary": "In today's AI-driven world, traditional databases are no longer sufficient for handling unstructured data such as images, videos, audio, and natural language. Enter the vector database—a new class of databases designed to store, index, and query vector embeddings, the numerical representations of unstructured data.",
+      "category": "AI & LLMs",
+      "tags": [
+        "Vector databases",
+        "AI"
+      ],
+      "date": "",
+      "href": "articles/vector-databases-ai.html",
+      "thumbnail": "assets/images/articles/vector-databases-ai.webp",
+      "aliases": [
+        "intro",
+        "what-is-vector",
+        "core-idea",
+        "how-it-works",
+        "use-cases",
+        "leading-dbs",
+        "why-matter",
+        "conclusion"
+      ],
+      "shortSummary": "Vector database, a new class of databases designed to store, index, and query vector embeddings."
+    },
+    {
+      "id": "ai-revolution-healthcare",
+      "title": "AI Revolution in Healthcare",
+      "originalTitle": "🤖 AI Revolution in Healthcare",
+      "shortTitle": "AI Revolution in Healthcare",
+      "summary": "The integration of artificial intelligence into healthcare is transforming the industry at an unprecedented pace. From diagnostics to treatment personalization, AI is enabling healthcare providers to deliver more accurate, efficient, and accessible care. The potential for AI to revolutionize healthcare lies in its ability to process vast amounts of medical data, identify patterns invisible to the human eye, and support clinical decision-making.",
+      "category": "Research",
+      "tags": [
+        "Healthcare",
+        "AI"
+      ],
+      "date": "",
+      "href": "articles/ai-revolution-healthcare.html",
+      "thumbnail": "assets/images/articles/ai-revolution-healthcare.webp",
+      "aliases": [],
+      "shortSummary": "How artificial intelligence is transforming diagnostics and patient care with unprecedented accuracy."
+    },
+    {
+      "id": "quantum-computing-breakthrough",
+      "title": "Quantum Computing Breakthrough",
+      "originalTitle": "⚛️ Quantum Computing Breakthrough",
+      "shortTitle": "Quantum Computing Breakthrough",
+      "summary": "The recent announcement of a stable 256-qubit quantum processor represents a monumental leap forward in quantum computing capabilities. This breakthrough brings us closer to achieving quantum advantage—the point where quantum computers can solve problems that are practically impossible for classical computers. The new processor demonstrates unprecedented coherence times and error correction capabilities, addressing two of the most significant challenges in quantum computing.",
+      "category": "Research",
+      "tags": [
+        "Quantum Computing",
+        "Technology"
+      ],
+      "date": "",
+      "href": "articles/quantum-computing-breakthrough.html",
+      "thumbnail": "assets/images/articles/quantum-computing-breakthrough.webp",
+      "aliases": [],
+      "shortSummary": "Researchers achieve quantum supremacy with new 256-qubit processor, opening doors to previously impossible calculations."
+    },
+    {
+      "id": "future-remote-work",
+      "title": "The Future of Remote Work",
+      "originalTitle": "🏠 The Future of Remote Work",
+      "shortTitle": "The Future of Remote Work",
+      "summary": "The pandemic accelerated a remote work revolution that was already underway, but what comes next? As organizations settle into new working models, we're seeing the emergence of hybrid approaches that blend the best of remote and in-office work. The future of work isn't about choosing between fully remote or fully office-based—it's about creating flexible, adaptive systems that prioritize outcomes over presence.",
+      "category": "Technology & Society",
+      "tags": [
+        "Remote Work",
+        "Business"
+      ],
+      "date": "",
+      "href": "articles/future-remote-work.html",
+      "thumbnail": "assets/images/articles/future-remote-work.webp",
+      "aliases": [],
+      "shortSummary": "How hybrid models are reshaping corporate culture and productivity in the post-pandemic era."
+    },
+    {
+      "id": "blockchain-beyond-cryptocurrency",
+      "title": "Blockchain Beyond Cryptocurrency",
+      "originalTitle": "⛓️ Blockchain Beyond Cryptocurrency",
+      "shortTitle": "Blockchain Beyond Cryptocurrency",
+      "summary": "While blockchain technology gained fame through cryptocurrencies like Bitcoin and Ethereum, its potential applications extend far beyond digital money. At its core, blockchain is a distributed ledger technology that enables secure, transparent, and tamper-resistant record-keeping. These characteristics make it valuable for numerous applications across industries, from supply chain management to digital identity verification.",
+      "category": "Architecture",
+      "tags": [
+        "Blockchain",
+        "Technology"
+      ],
+      "date": "",
+      "href": "articles/blockchain-beyond-cryptocurrency.html",
+      "thumbnail": "assets/images/articles/blockchain-beyond-cryptocurrency.webp",
+      "aliases": [],
+      "shortSummary": "Exploring practical applications of blockchain technology in supply chain, voting systems, and digital identity."
+    },
+    {
+      "id": "edge-computing-trends",
+      "title": "Edge Computing Trends 2025",
+      "originalTitle": "🌐 Edge Computing Trends 2025",
+      "shortTitle": "Edge Computing Trends 2025",
+      "summary": "As we approach 2025, edge computing is evolving from an emerging technology to a critical component of modern IT infrastructure. The exponential growth of IoT devices, the demands of real-time applications, and privacy concerns are driving computation and data storage closer to where data is generated. This shift from centralized cloud computing to distributed edge architectures is reshaping how we process information and deliver digital services.",
+      "category": "Cloud & Platforms",
+      "tags": [
+        "Edge Computing",
+        "IoT"
+      ],
+      "date": "",
+      "href": "articles/edge-computing-trends.html",
+      "thumbnail": "assets/images/articles/edge-computing-trends.webp",
+      "aliases": [],
+      "shortSummary": "How processing data closer to the source is revolutionizing IoT, autonomous vehicles, and real-time analytics."
+    },
+    {
+      "id": "cybersecurity-ai-age",
+      "title": "Cybersecurity in the Age of AI",
+      "originalTitle": "🔒 Cybersecurity in the Age of AI",
+      "shortTitle": "Cybersecurity in the Age of AI",
+      "summary": "The integration of artificial intelligence into cybersecurity represents a double-edged sword. On one hand, AI-powered security systems can detect threats with unprecedented speed and accuracy. On the other, cybercriminals are leveraging the same technology to create more sophisticated attacks. This evolving landscape requires a fundamental rethinking of how we approach digital security in an AI-driven world.",
+      "category": "Engineering",
+      "tags": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "date": "",
+      "href": "articles/cybersecurity-ai-age.html",
+      "thumbnail": "assets/images/articles/cybersecurity-ai-age.webp",
+      "aliases": [],
+      "shortSummary": "How machine learning is being used both to enhance security measures and by attackers to create more sophisticated threats."
+    },
+    {
+      "id": "sustainable-technology",
+      "title": "Sustainable Technology Solutions",
+      "originalTitle": "🌱 Sustainable Technology Solutions",
+      "shortTitle": "Sustainable Technology Solutions",
+      "summary": "As climate change concerns intensify, the technology sector is increasingly focused on developing sustainable solutions that reduce environmental impact while maintaining performance. From energy-efficient data centers to circular economy principles in hardware manufacturing, sustainable technology is evolving from a niche concern to a central business imperative. These innovations are not just good for the planet—they're increasingly good for the bottom line.",
+      "category": "Technology & Society",
+      "tags": [
+        "Sustainability",
+        "Green Tech"
+      ],
+      "date": "",
+      "href": "articles/sustainable-technology.html",
+      "thumbnail": "assets/images/articles/sustainable-technology.webp",
+      "aliases": [],
+      "shortSummary": "Innovations in green tech that are helping companies reduce their carbon footprint while maintaining efficiency."
+    },
+    {
+      "id": "low-code-platforms",
+      "title": "The Rise of Low-Code Platforms",
+      "originalTitle": "🛠️ The Rise of Low-Code Platforms",
+      "shortTitle": "The Rise of Low-Code Platforms",
+      "summary": "Low-code and no-code platforms are revolutionizing software development by enabling people with limited programming experience to create applications through visual interfaces and configuration rather than traditional coding. This democratization of development is addressing the chronic shortage of skilled programmers while accelerating digital transformation across industries. The rise of these platforms represents a fundamental shift in who can build software and how quickly it can be delivered.",
+      "category": "Engineering",
+      "tags": [
+        "Development",
+        "Low-Code"
+      ],
+      "date": "",
+      "href": "articles/low-code-platforms.html",
+      "thumbnail": "assets/images/articles/low-code-platforms.webp",
+      "aliases": [],
+      "shortSummary": "How low-code and no-code platforms are democratizing software development across industries."
+    },
+    {
+      "id": "5g-iot-impact",
+      "title": "5G Technology Impact on IoT",
+      "originalTitle": "📶 5G Technology Impact on IoT",
+      "shortTitle": "5G Technology Impact on IoT",
+      "summary": "The deployment of 5G networks is set to revolutionize the Internet of Things (IoT) by addressing key limitations of previous cellular technologies. With significantly higher speeds, lower latency, and greater device density support, 5G enables IoT applications that were previously impractical or impossible. This synergy between 5G and IoT is creating new possibilities across industries from manufacturing to healthcare.",
+      "category": "Cloud & Platforms",
+      "tags": [
+        "5G",
+        "IoT"
+      ],
+      "date": "",
+      "href": "articles/5g-iot-impact.html",
+      "thumbnail": "assets/images/articles/5g-iot-impact.webp",
+      "aliases": [],
+      "shortSummary": "Exploring how 5G networks are revolutionizing Internet of Things applications and connectivity."
+    },
+    {
+      "id": "data-privacy-digital-age",
+      "title": "Data Privacy in the Digital Age",
+      "originalTitle": "🔐 Data Privacy in the Digital Age",
+      "shortTitle": "Data Privacy in the Digital Age",
+      "summary": "In an era of unprecedented data collection and analysis, privacy has become one of the most pressing concerns for individuals, businesses, and regulators. The digital age has created a paradox: while technology enables incredible convenience and personalization, it also poses significant risks to personal privacy. Navigating this landscape requires a careful balance between innovation and protection, with new approaches emerging to address these complex challenges.",
+      "category": "Technology & Society",
+      "tags": [
+        "Privacy",
+        "Data Protection"
+      ],
+      "date": "",
+      "href": "articles/data-privacy-digital-age.html",
+      "thumbnail": "assets/images/articles/data-privacy-digital-age.webp",
+      "aliases": [],
+      "shortSummary": "Understanding the importance of data privacy and new regulations affecting businesses worldwide."
+    },
+    {
+      "id": "machine-learning-ethics",
+      "title": "Machine Learning Ethics",
+      "originalTitle": "⚖️ Machine Learning Ethics",
+      "shortTitle": "Machine Learning Ethics",
+      "summary": "As machine learning systems become increasingly integrated into decision-making processes that affect people's lives, ethical considerations have moved from academic discussions to practical imperatives. From hiring algorithms to predictive policing, ML systems can perpetuate or amplify existing biases, create new forms of discrimination, and operate with troubling opacity. Addressing these ethical challenges requires a multidisciplinary approach that considers technical, social, and philosophical dimensions.",
+      "category": "Technology & Society",
+      "tags": [
+        "Ethics",
+        "Machine Learning"
+      ],
+      "date": "",
+      "href": "articles/machine-learning-ethics.html",
+      "thumbnail": "assets/images/articles/machine-learning-ethics.webp",
+      "aliases": [],
+      "shortSummary": "Examining the ethical considerations and responsibilities in developing and deploying ML systems."
+    }
+  ],
+  "newsletterUrl": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7331775063240704002"
+}
