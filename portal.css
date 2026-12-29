@@ -138,3 +138,16 @@
 @media(max-width:760px){.portal-body{--portal-header:58px}.portal-top{padding:8px 12px;gap:10px;flex-wrap:nowrap}.portal-brandmark,.portal-top-link{display:none}.portal-brand{font-size:1rem}.portal-brand img{width:28px;height:28px}.portal-menu-button{display:block;padding:7px 9px}.portal-top-search{width:auto;max-width:44vw}.portal-top-search input{font-size:.8rem;padding:8px}.portal-top-search button{display:none}.portal-layout{display:block}.portal-nav{display:none;position:fixed;top:var(--portal-header);bottom:0;left:0;height:auto;width:min(290px,85vw);z-index:119;box-shadow:var(--shadow)}.portal-nav[data-open=true]{display:block}.portal-page{padding:20px 14px 32px}.portal-rail{grid-template-columns:1fr}.portal-feature{grid-template-columns:1fr}.portal-feature-image{grid-row:1;max-height:180px}.portal-feature-image img{max-height:180px;aspect-ratio:16/9}.portal-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.portal-card-body{padding:10px}.portal-profile-wrap{padding:0 14px}.portal-profile-wrap .hero{grid-template-columns:1fr}.portal-profile-wrap .photo{margin:auto}.portal-profile-wrap .journey{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-reader h1{font-size:2rem}.portal-reader-meta button{margin-left:0}}
 @media(max-width:440px){.portal-card-grid{grid-template-columns:1fr}.portal-brand img{display:none}.portal-profile-wrap .pillars,.portal-profile-wrap .education-grid,.portal-profile-wrap .credential-grid{grid-template-columns:1fr}.portal-profile-wrap .leadership-philosophy .lp-principles{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-reader-image{max-width:100%}.portal-hero-heading{font-size:2.15rem}}
 .portal-profile-wrap h2[id]{scroll-margin-top:85px}
+
+/* Compact editorial thumbnails: keep the focus on readable article titles. */
+.portal-feature{grid-template-columns:minmax(0,1fr) 160px;align-items:center;gap:12px;padding:14px}
+.portal-feature-copy{padding:4px;min-width:0}
+.portal-feature-image{grid-row:auto;align-self:center;height:auto;min-height:0;max-height:none}
+.portal-feature-image img{width:160px;height:100px;max-height:none;aspect-ratio:8/5;object-fit:cover;border-radius:8px}
+.portal-card{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:start;gap:0;padding:10px}
+.portal-card-image{width:96px;border-radius:6px;overflow:hidden;margin-top:3px}
+.portal-card-image img{width:96px;height:64px;aspect-ratio:3/2}
+.portal-card-body{padding:0 0 0 12px;min-width:0}
+.portal-reader-image{max-width:200px}
+@media(max-width:1230px){.portal-card-grid{grid-template-columns:1fr}.portal-feature{grid-template-columns:minmax(0,1fr) 128px}.portal-feature-image img{width:128px;height:80px}}
+@media(max-width:760px){.portal-feature{grid-template-columns:minmax(0,1fr) 88px;gap:8px;padding:12px}.portal-feature-image img{width:88px;height:58px}.portal-card-grid{grid-template-columns:1fr}.portal-card{grid-template-columns:80px minmax(0,1fr)}.portal-card-image,.portal-card-image img{width:80px}.portal-card-image img{height:54px}.portal-card-body{padding-left:10px}}
